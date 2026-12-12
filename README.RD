@@ -1,6 +1,5 @@
 
-![Screenshots](https://raw.githubusercontent.com/javiermisol/86Box/refs/heads/main/logo.png)
-
+![Screenshot 86Box](https://raw.githubusercontent.com/javiermisol/86Box/refs/heads/main/logo.png)
 
 86Box es un emulador x86 de bajo nivel que ejecuta sistemas operativos y software más antiguos diseñados para sistemas de PC de IBM y compatibles desde 1981 a través de diseños de sistemas bastante recientes basados en el bus PCI.
 Características
