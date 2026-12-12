@@ -1,5 +1,5 @@
 
-![Screenshots 86Box ](https://github.com/javiermisol/86Box/blob/main/logo.png)
+![Screenshot 86Box ](https://github.com/javiermisol/86Box/blob/main/logo.png)
 ![Screenshot spigot ](https://github.com/javiermisol/BuildTools/blob/main/spigot-300x300.png)
 
 
