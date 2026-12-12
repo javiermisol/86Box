@@ -1,6 +1,5 @@
 
-![Screenshot 86Box ](https://github.com/javiermisol/86Box/blob/main/logo.png)
-![Screenshot spigot ](https://github.com/javiermisol/BuildTools/blob/main/spigot-300x300.png)
+![Screenshots](https://github.com/javiermisol/86Box/blob/main/logo.png)
 
 
 86Box es un emulador x86 de bajo nivel que ejecuta sistemas operativos y software más antiguos diseñados para sistemas de PC de IBM y compatibles desde 1981 a través de diseños de sistemas bastante recientes basados en el bus PCI.
